@@ -2156,14 +2156,14 @@ wheels = [
 
 [[package]]
 name = "harlequin-sqlite-ssh"
-version = "0.1.0"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "harlequin" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/73/77b73ef3b9d3e9ee8dbf4464322319c4338e03a13efa94cadaf4a5e607f4/harlequin_sqlite_ssh-0.1.0.tar.gz", hash = "sha256:a138b4a696324f586312f01223814b50b4a561824c8e51ce86b9447986f09b4c", size = 59527, upload-time = "2026-12-03T07:25:39.913Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/df/b7/5c85daa455cd449e68c3403e8c3b3bf1cda70254b0c60f4dcb2a482c421e/harlequin_sqlite_ssh-0.1.2.tar.gz", hash = "sha256:dffa82005598011648a0981aae282b6096bf242bc26e5af2aef04366db0eb9c7", size = 60894, upload-time = "2026-12-23T17:15:51.875Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/91/6a/929da22b7f399ea71641c77d6a50bc7c44eaa7962144c880ded3588755f2/harlequin_sqlite_ssh-0.1.0-py3-none-any.whl", hash = "sha256:be9b19ff9e65122187ce095516cc3f0f1ac04a758022ce4549b68ba45398bf8d", size = 37327, upload-time = "2026-12-03T07:25:38.783Z" },
+    { url = "https://files.pythonhosted.org/packages/50/66/d4a56a16b0969404884aaad4019ef3abdca3063eb37dfec7ba4a55ed896b/harlequin_sqlite_ssh-0.1.2-py3-none-any.whl", hash = "sha256:83b6732d89802294a9bbcd384332863a1ae914b26df2013e6a1fcfda82dfb9b3", size = 37793, upload-time = "2026-12-23T17:15:50.848Z" },
 ]
 
 [[package]]
